@@ -1,16 +1,13 @@
 <p align="center">
   <img src="./profile-banner.svg" width="100%" alt="Spandana Pabolu" />
 </p>
-<h1 align="center">Hi, I'm Spandana Pabolu 👋</h1>
 
-<h3 align="center">
-Computer Science Undergraduate | Full-Stack Developer | AI/ML Enthusiast
-</h3>
-<h1 align="center">Hi, I'm Spandana Pabolu 👋</h1>
-
-<h3 align="center">
-Computer Science Undergraduate | Full-Stack Developer | AI/ML Enthusiast
-</h3>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1300&color=38BDF8&center=true&vCenter=true&width=750&height=45&lines=Full-Stack+Developer;AI%2FML+Enthusiast;Exploring+Distributed+Systems;Building+with+IoT+%26+Edge+Computing"
+    alt="Dynamic developer interests"
+  />
+</p>
 
 <p align="center">
 Building practical software across web, mobile, AI, and connected systems.
