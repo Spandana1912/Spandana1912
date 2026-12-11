@@ -1,8 +1,5 @@
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=100&lines=Spandana+Pabolu;Full-Stack+Developer;AI%2FML+Enthusiast;Exploring+Distributed+Systems;Building+with+IoT+%26+Edge+Computing"
-    alt="Spandana Pabolu and her interests"
-  />
+  <img src="./profile-banner.svg" width="100%" alt="Spandana Pabolu" />
 </p>
 <h1 align="center">Hi, I'm Spandana Pabolu 👋</h1>
 
