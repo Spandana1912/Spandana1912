@@ -57,19 +57,38 @@ Document question-answering system using hybrid retrieval and locally hosted lan
 ## Technical Skills
 
 **Languages**
-Java · Python · C · JavaScript · Haskell
 
-**Web & Mobile**
-React · Node.js · Express · HTML · CSS · Flutter
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,js,haskell" />
+</p>
+
+**Web & Mobile Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,flutter" />
+</p>
 
 **AI / ML**
-TensorFlow · OpenCV · LlamaIndex · ChromaDB · Ollama
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" />
+  <br/>
+  <sub>LlamaIndex · ChromaDB · Ollama</sub>
+</p>
 
 **Databases**
-MongoDB · MySQL · Firebase · Firestore
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+</p>
 
 **Tools & Platforms**
-Git · GitHub · Linux · VS Code · Streamlit · Arduino IDE · ESP32 · STM32
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,arduino,stackoverflow" />
+  <br/>
+  <sub>Streamlit · ESP32 · STM32</sub>
+</p>
 
 ---
 
