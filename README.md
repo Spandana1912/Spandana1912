@@ -1,7 +1,9 @@
 <p align="center">
-  <img src="./a_cinematic_modern_tech_themed_banner_in_deep_mid.png"
-       alt="Spandana Pabolu — Developer Banner"
-       width="100%" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Spandana+Pabolu;Full-Stack+Developer;AI%2FML+Enthusiast;Software+Engineering+Explorer"
+    alt="Typing SVG"
+  />
+</p>
 </p>
 <h1 align="center">Hi, I'm Spandana Pabolu 👋</h1>
 
