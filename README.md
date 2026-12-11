@@ -1,9 +1,8 @@
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Spandana+Pabolu;Full-Stack+Developer;AI%2FML+Enthusiast;Software+Engineering+Explorer"
-    alt="Typing SVG"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=100&lines=Spandana+Pabolu;Full-Stack+Developer;AI%2FML+Enthusiast;Exploring+Distributed+Systems;Building+with+IoT+%26+Edge+Computing"
+    alt="Spandana Pabolu and her interests"
   />
-</p>
 </p>
 <h1 align="center">Hi, I'm Spandana Pabolu 👋</h1>
 
