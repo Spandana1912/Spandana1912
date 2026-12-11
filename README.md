@@ -1,4 +1,8 @@
-
+<p align="center">
+  <img src="./a_cinematic_modern_tech_themed_banner_in_deep_mid.png"
+       alt="Spandana Pabolu — Developer Banner"
+       width="100%" />
+</p>
 <h1 align="center">Hi, I'm Spandana Pabolu 👋</h1>
 
 <h3 align="center">
