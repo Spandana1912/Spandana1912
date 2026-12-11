@@ -27,34 +27,33 @@
 
 ---
 
-<h2 align="center"><code>01 // ABOUT ME</code></h2>
+<h2 align="center">
+  <img src="https://img.shields.io/badge/01-ABOUT%20ME-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" />
+</h2>
 
-<p align="center">
-  I'm a Computer Science and Engineering undergraduate at
-  <b>Amrita Vishwa Vidyapeetham</b>, interested in building software
-  that solves practical problems.
-</p>
+<div align="center">
 
-<p align="center">
-  I enjoy working across the development stack — designing interfaces,
-  building backend systems, developing mobile applications, and
-  experimenting with AI-powered solutions.
-</p>
+```text
+┌─────────────────────── ABOUT.SPANDANA ───────────────────────┐
 
-<p align="center">
-  I'm particularly interested in Retrieval-Augmented Generation,
-  local AI systems, Internet of Things, Edge Computing, and
-  Distributed Systems.
-</p>
+  $ whoami
 
-<p align="center">
-  I enjoy understanding how systems work under the hood and
-  turning technical concepts into functional projects.
-</p>
+  Computer Science undergraduate @ Amrita Vishwa Vidyapeetham
 
-<p align="center">
-  <code>LEARN → BUILD → EXPERIMENT → IMPROVE</code>
-</p>
+  $ interests --list
+
+  > Full-Stack Development
+  > Artificial Intelligence & Machine Learning
+  > Retrieval-Augmented Generation
+  > IoT & Edge Computing
+  > Distributed Systems
+
+  $ current_focus
+
+  Exploring how intelligent applications and reliable systems
+  come together to solve real-world problems.
+
+└──────────────────────────────────────────────────────────────┘
 
 ---
 
