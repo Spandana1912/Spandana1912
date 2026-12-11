@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="./profile-banner.svg" width="100%" alt="Spandana Pabolu" />
 </p>
@@ -10,156 +11,264 @@
 </p>
 
 <p align="center">
-  <code>COMPUTER SCIENCE UNDERGRADUATE</code> |
-  <code>DEVELOPER</code> |
-  <code>PROBLEM SOLVER</code>
+  <code>COMPUTER SCIENCE UNDERGRADUATE</code>
+  &nbsp; <code>DEVELOPER</code>
+  &nbsp; <code>PROBLEM SOLVER</code>
 </p>
 
 <p align="center">
-  Building practical software across web, AI, mobile, and connected systems.
+  Building practical software across web, mobile, AI, and connected systems.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Spandana1912">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/spandana-pabolu-862015358/">LinkedIn</a> ·
+  <a href="https://github.com/Spandana1912">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/spandana-pabolu-862015358/">LinkedIn</a>
+  &nbsp;·&nbsp;
   <a href="https://narayana-kshetram-app.vercel.app">Live Project</a>
 </p>
 
 ---
 
 <h2 align="center">
-  <img src="https://img.shields.io/badge/01-ABOUT%20ME-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" />
+  <img src="https://img.shields.io/badge/01-ABOUT%20ME-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" alt="About Me" />
 </h2>
 
-<div align="center">
+<table>
+<tr>
+<td>
 
-```text
-┌─────────────────────── ABOUT.SPANDANA ───────────────────────┐
+<pre>
+┌────────────────────── SPANDANA.PABOLU ──────────────────────┐
 
   $ whoami
 
-  Computer Science undergraduate @ Amrita Vishwa Vidyapeetham
+  Computer Science & Engineering Student
+  Amrita Vishwa Vidyapeetham
 
-  $ interests --list
+  $ what_i_do
 
-  > Full-Stack Development
-  > Artificial Intelligence & Machine Learning
-  > Retrieval-Augmented Generation
-  > IoT & Edge Computing
-  > Distributed Systems
+  > Build full-stack and mobile applications
+  > Experiment with AI/ML and local LLMs
+  > Explore IoT and embedded systems
+  > Learn how distributed systems work
 
-  $ current_focus
+  $ current_mindset
 
-  Exploring how intelligent applications and reliable systems
-  come together to solve real-world problems.
+  Curious about the engineering behind reliable,
+  intelligent, and scalable software.
 
-└──────────────────────────────────────────────────────────────┘
+└─────────────────────────────────────────────────────────────┘
+</pre>
 
----
-
-<h2 align="center"><code>02 // FEATURED PROJECTS</code></h2>
-
-<h3 align="center">01. Narayana Kshetram</h3>
-
-<p align="center"><b>Digital Token & Photo-Pass Management System</b></p>
+</td>
+</tr>
+</table>
 
 <p align="center">
-  A web-based application designed to streamline temple operations
-  through digital token management and photo-pass handling.
-  Includes backend services for managing records and processing
-  uploaded images.
+  I enjoy moving beyond tutorials and turning technical concepts
+  into working projects. From building applications to experimenting
+  with AI and connected devices, I'm always looking for something
+  new to understand and build.
 </p>
 
 <p align="center">
-  <b>Tech Stack</b><br/>
-  React · Node.js · Express · MongoDB · Sharp
+  <code>LEARN → BUILD → EXPERIMENT → IMPROVE</code>
+</p>
+
+---
+
+<h2 align="center">
+  <img src="https://img.shields.io/badge/02-FEATURED%20PROJECTS-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" alt="Featured Projects" />
+</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">01. Narayana Kshetram</h3>
+
+<p align="center">
+  <code>FULL-STACK WEB APPLICATION</code>
+</p>
+
+<p align="center">
+  <b>Digitizing temple operations.</b>
+</p>
+
+<p align="center">
+  A digital token and photo-pass management application
+  designed to simplify temple workflows. Includes backend
+  services for managing records and processing uploaded images.
+</p>
+
+<p align="center">
+  <b>Technologies</b>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" alt="Narayana Kshetram technologies" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Spandana1912/narayana-kshetram-app">
-    View Repository →
-  </a>
-  &nbsp; | &nbsp;
-  <a href="https://narayana-kshetram-app.vercel.app">
-    Live Application →
+    SOURCE CODE ↗
   </a>
 </p>
 
----
+<p align="center">
+  <a href="https://narayana-kshetram-app.vercel.app">
+    LIVE DEMO ↗
+  </a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
 
 <h3 align="center">02. Clean News Global</h3>
 
-<p align="center"><b>Cross-Platform News Application</b></p>
-
 <p align="center">
-  A Flutter-based news application featuring regional and
-  international news, multilingual support, category-based browsing,
-  text-to-speech, light and dark themes, and offline article saving
-  with Firebase-backed functionality.
+  <code>CROSS-PLATFORM MOBILE APP</code>
 </p>
 
 <p align="center">
-  <b>Tech Stack</b><br/>
-  Flutter · Dart · Firebase · REST APIs
+  <b>News without language barriers.</b>
+</p>
+
+<p align="center">
+  A Flutter-based news application featuring regional
+  and international coverage, multilingual browsing,
+  text-to-speech, theme switching, and offline article saving.
+</p>
+
+<p align="center">
+  <b>Technologies</b>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase" alt="Clean News technologies" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Spandana1912/Clean-news-global">
-    View Repository →
+    SOURCE CODE ↗
   </a>
 </p>
 
----
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 <h3 align="center">03. Local RAG Chatbot</h3>
 
-<p align="center"><b>Document-Based Question Answering System</b></p>
-
 <p align="center">
-  A locally running Retrieval-Augmented Generation application
-  that retrieves relevant information from documents and generates
-  context-aware answers. Explores hybrid retrieval, query processing,
-  vector databases, and locally hosted language models.
+  <code>LOCAL AI / RAG SYSTEM</code>
 </p>
 
 <p align="center">
-  <b>Tech Stack</b><br/>
-  Python · LlamaIndex · ChromaDB · Ollama
+  <b>Making documents conversational.</b>
+</p>
+
+<p align="center">
+  A locally hosted document question-answering system
+  combining retrieval and language generation to produce
+  context-aware answers using document content.
+</p>
+
+<p align="center">
+  <b>Technologies</b>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+  <br/>
+  <sub>LlamaIndex · ChromaDB · Ollama</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/Spandana1912/local-rag-chatbot">
-    View Repository →
+    SOURCE CODE ↗
   </a>
 </p>
 
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">04. Exploring Next</h3>
+
+<p align="center">
+  <code>ENGINEERING & EXPERIMENTATION</code>
+</p>
+
+<p align="center">
+  <b>Understanding systems beyond the application layer.</b>
+</p>
+
+<p align="center">
+  Currently exploring distributed architectures,
+  system reliability, Edge Computing, and AI-assisted
+  Software Engineering.
+</p>
+
+<p align="center">
+  <code>DESIGN</code>
+  <code>BUILD</code>
+  <code>TEST</code>
+  <code>LEARN</code>
+</p>
+
+</td>
+</tr>
+</table>
+
 ---
 
-<h2 align="center"><code>03 // TECHNICAL ARSENAL</code></h2>
+<h2 align="center">
+  <img src="https://img.shields.io/badge/03-TECHNOLOGIES%20I%20WORK%20WITH-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" alt="Technology Stack" />
+</h2>
 
-<p align="center"><b>Languages</b></p>
+<p align="center">
+  <b>⌘ Programming Languages</b>
+</p>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,c,js,haskell" alt="Programming languages" />
 </p>
 
-<p align="center"><b>Web & Mobile Development</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,flutter" alt="Web and mobile technologies" />
+  <b>⌘ Web & Mobile Development</b>
 </p>
 
-<p align="center"><b>AI & Machine Learning</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,flutter" alt="Web and mobile development" />
+</p>
+
+<p align="center">
+  <b>⌘ AI & Machine Learning</b>
+</p>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=tensorflow,opencv" alt="AI and machine learning" />
   <br/>
   <sub>LlamaIndex · ChromaDB · Ollama</sub>
 </p>
 
-<p align="center"><b>Databases & Backend Services</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" alt="Databases" />
+  <b>⌘ Databases & Backend Services</b>
 </p>
 
-<p align="center"><b>Development Tools & Platforms</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" alt="Databases and backend services" />
+</p>
+
+<p align="center">
+  <b>⌘ Tools & Embedded Platforms</b>
+</p>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,arduino" alt="Development tools" />
   <br/>
@@ -168,22 +277,35 @@
 
 ---
 
-<h2 align="center"><code>04 // CURRENTLY EXPLORING</code></h2>
+<h2 align="center">
+  <img src="https://img.shields.io/badge/04-CURRENTLY%20EXPLORING-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" alt="Currently Exploring" />
+</h2>
 
-<p align="center">
-  <code>Distributed Systems</code> ·
-  <code>Edge Computing</code> ·
-  <code>AI-powered Applications</code>
-</p>
-
-<p align="center">
-  <code>Software Engineering</code> ·
-  <code>System Reliability</code>
-</p>
+<table>
+<tr>
+<td align="center" width="33%">
+  <h3>01</h3>
+  <b>Distributed Systems</b>
+  <p><sub>Architecture · Communication · Reliability</sub></p>
+</td>
+<td align="center" width="33%">
+  <h3>02</h3>
+  <b>Edge Computing</b>
+  <p><sub>Connected Devices · Edge Intelligence</sub></p>
+</td>
+<td align="center" width="33%">
+  <h3>03</h3>
+  <b>AI Engineering</b>
+  <p><sub>RAG · Local LLMs · AI Applications</sub></p>
+</td>
+</tr>
+</table>
 
 ---
 
-<h2 align="center"><code>05 // GITHUB ACTIVITY</code></h2>
+<h2 align="center">
+  <img src="https://img.shields.io/badge/05-GITHUB%20ACTIVITY-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" alt="GitHub Activity" />
+</h2>
 
 <p align="center">
   <img
@@ -200,7 +322,9 @@
 
 ---
 
-<h2 align="center"><code>06 // CONTRIBUTION GRAPH</code></h2>
+<h2 align="center">
+  <img src="https://img.shields.io/badge/06-CONTRIBUTION%20GRAPH-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" alt="Contribution Graph" />
+</h2>
 
 <p align="center">
   <img
@@ -212,10 +336,13 @@
 
 ---
 
-<h2 align="center"><code>07 // CONNECT</code></h2>
+<h2 align="center">
+  <img src="https://img.shields.io/badge/07-LET'S%20CONNECT-0D1117?style=for-the-badge&labelColor=0D1117&color=38BDF8" alt="Let's Connect" />
+</h2>
 
 <p align="center">
-  Open to learning, collaborating, and building meaningful projects.
+  Always interested in learning, collaborating, and building
+  meaningful projects with other developers.
 </p>
 
 <p align="center">
@@ -228,5 +355,5 @@
 </p>
 
 <p align="center">
-  <sub><code>Learn continuously. Build thoughtfully. Improve with every iteration.</code></sub>
+  <code>BUILD WITH CURIOSITY. ENGINEER WITH PURPOSE.</code>
 </p>
