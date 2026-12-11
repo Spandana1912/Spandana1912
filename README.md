@@ -119,3 +119,14 @@ Edge Computing · Distributed Systems
 <p align="center">
 <i>Learn continuously. Build thoughtfully. Improve with every iteration.</i>
 </p>
+---
+
+## Contribution Activity
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Spandana1912/Spandana1912/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub contribution snake animation"
+    width="100%"
+  />
+</p>
