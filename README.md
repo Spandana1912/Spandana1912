@@ -6,6 +6,11 @@
 <h3 align="center">
 Computer Science Undergraduate | Full-Stack Developer | AI/ML Enthusiast
 </h3>
+<h1 align="center">Hi, I'm Spandana Pabolu 👋</h1>
+
+<h3 align="center">
+Computer Science Undergraduate | Full-Stack Developer | AI/ML Enthusiast
+</h3>
 
 <p align="center">
 Building practical software across web, mobile, AI, and connected systems.
